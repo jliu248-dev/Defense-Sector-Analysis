@@ -16,7 +16,8 @@ A Python-based financial analysis comparing five major U.S. defense contractors 
 - **Data sources** — Yahoo Finance (via yfinance API)
 
 ## Project Structure
-company-eval-project/
+```
+Defense-Sector-Analysis/
 ├── scripts/
 │   ├── pull_data.py ---># Pulls current stock snapshot data
 │   ├── financials.py ---># Pulls historical revenue/income/margins
@@ -30,6 +31,7 @@ company-eval-project/
 │   ├── margin_over_time.png
 │   └── revenue_comparison.png
 └── README.md
+```
 
 ## How to Run
 
@@ -42,7 +44,7 @@ source venv/bin/activate
 
 3. Install dependencies:
 
-pip install yfinance pandas matplotlib
+pip install -r requirements.txt
 
 4. Run scripts in order:
 
@@ -53,7 +55,7 @@ python3 scripts/valuation.py
 
 ## Findings 
 REVENUE AND PROFITABILITY
-All five companies are in a very high demand market as the US government will always need defense technology and production to operate a successful military. All five companies grew revenue over the past five years. The profitability of investment on the other hand, told a different story. Lockheed Martin and General Dynamics were the most consistent. LMT held net margins between 6% and 10% over a five year period meaning that their operating cost, interest owed and taxes hasn't fluctuated too much. General dynamics has an even more consistent net margin holding between 7.8%-8.6% of its revenues in the past five years. Northrup Grumman has a more volatile margin holding between 13.4% margin in 2022 down to 5.2% in 2023 which means the company is keeping less and less of its profit for every dollar of sales they eventually recovered to 10% from 2024-2025. RTX showed clear improvement climbing from a 4.6% margin to a 7.6% all in 2 years (2023-2025). 
+All five companies are in a very high demand market as the US government will always need defense technology and production to operate a successful military. All five companies grew revenue from 2022 to 2025. The profitability of investment on the other hand, told a different story. Lockheed Martin and General Dynamics were the most consistent. LMT held net margins between 6% and 10% over the four years from 2022 to 2025 meaning that their operating cost, interest owed and taxes hasn't fluctuated too much. General dynamics has an even more consistent net margin holding between 7.8%-8.6% of its revenues from 2022 to 2025. Northrop Grumman has a more volatile margin holding between 13.4% margin in 2022 down to 5.2% in 2023 which means the company is keeping less and less of its profit for every dollar of sales they eventually recovered to 10% from 2024-2025. RTX showed clear improvement climbing from a 4.6% margin to a 7.6% all in 2 years (2023-2025). 
 
 Boeing was the outlier as it posted heavy net loss in 2022 with a -7.4% margin, in 2023 a -2.9% margin and then an astounding -17.8%  margin in 2024. In simple terms for every $100 in revenue Boeing brings in they lose $17.8 from costs incurred. Not necessarily meaning that Boeing doesn't have the chance to be profitable but they may need to find some more cost effective ways to reduce their operating costs. By 2025, Boeing did turn a corner with a 2.5% margin but still it wasn't a lot comparatively to its peers. I also found that Boeing was leading in revenue with 89.5 Billion dollars meaning that the struggles are internally as the bottom line is still low. 
 
