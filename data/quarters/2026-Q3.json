@@ -1,0 +1,82 @@
+{
+  "quarter": "2026-Q3",
+  "previous": "2026-Q2",
+  "pulled": "2026-12-23",
+  "companies": {
+    "LMT": {
+      "now": {
+        "revenue": 20711000000.0,
+        "net_income": 1845000000.0,
+        "net_margin": 0.0890830959393559,
+        "source": "Yahoo"
+      },
+      "before": {
+        "revenue": 20063000000.0,
+        "net_income": 1836000000.0,
+        "net_margin": 0.09151173802522056,
+        "source": "Yahoo"
+      },
+      "pe": 22.242294
+    },
+    "RTX": {
+      "now": {
+        "revenue": 24965000000.0,
+        "net_income": 2583000000.0,
+        "net_margin": 0.10346485079110755,
+        "source": "Yahoo"
+      },
+      "before": {
+        "revenue": 24708000000.0,
+        "net_income": 2139000000.0,
+        "net_margin": 0.08657115104419622,
+        "source": "Yahoo"
+      },
+      "pe": 34.047153
+    },
+    "NOC": {
+      "now": {
+        "revenue": 11122000000.0,
+        "net_income": 1124000000.0,
+        "net_margin": 0.10106096025894623,
+        "source": "Yahoo"
+      },
+      "before": {
+        "revenue": 10876000000.0,
+        "net_income": 1094000000.0,
+        "net_margin": 0.10058845163663112,
+        "source": "Yahoo"
+      },
+      "pe": 17.808863
+    },
+    "GD": {
+      "now": {
+        "revenue": 14566000000.0,
+        "net_income": 1229000000.0,
+        "net_margin": 0.08437457091857752,
+        "source": "Yahoo"
+      },
+      "before": {
+        "revenue": 14094000000.0,
+        "net_income": 1160000000.0,
+        "net_margin": 0.0823045267489712,
+        "source": "Yahoo"
+      },
+      "pe": 21.829016
+    },
+    "BA": {
+      "now": {
+        "revenue": 24188000000.0,
+        "net_income": -116000000.0,
+        "net_margin": -0.004795766495783033,
+        "source": "Yahoo"
+      },
+      "before": {
+        "revenue": 24560000000.0,
+        "net_income": -444000000.0,
+        "net_margin": -0.01807817589576547,
+        "source": "SEC"
+      },
+      "pe": 16.65186
+    }
+  }
+}

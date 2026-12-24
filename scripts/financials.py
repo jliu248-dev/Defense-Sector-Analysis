@@ -1,34 +1,29 @@
-import yfinance as yf 
-import pandas as pd 
+"""Step 1: pull annual revenue, net income and net margin for each company."""
+import pandas as pd
+import yfinance as yf
 
-# List of companies we're analyzing 
-tickers = ["LMT", "RTX", "NOC", "GD", "BA"]
+from config import DATA, TICKERS
 
-# We'll store each company's data here
-all_data = []
 
-for ticker in tickers:
-    stock = yf.Ticker(ticker)
-    financials = stock.financials  # yearly income statement
+def main():
+    rows = []
+    for ticker in TICKERS:
+        statement = yf.Ticker(ticker).financials  # yearly income statement
+        revenue = statement.loc["Total Revenue"]
+        net_income = statement.loc["Net Income"]
+        for day in revenue.index:
+            rows.append({
+                "Ticker": ticker,
+                "Year": day.year,
+                "Revenue": revenue[day],
+                "Net Income": net_income[day],
+                "Net Margin": net_income[day] / revenue[day],
+            })
 
-    # Pull revenue and net income rows
-    revenue = financials.loc["Total Revenue"]
-    net_income = financials.loc["Net Income"]
+    df = pd.DataFrame(rows).dropna()  # Yahoo leaves the oldest year blank
+    df.to_csv(DATA / "financials.csv", index=False)
+    print(f"Saved annual financials ({len(df)} rows)")
 
-    # Loop through each year of data available
-    for date in revenue.index:
-        all_data.append({
-            "Ticker": ticker,
-            "Year": date.year,
-            "Revenue": revenue[date],
-            "Net Income": net_income[date],
-            "Net Margin": net_income[date] / revenue[date]
-        })
 
-# Turn it into a clean table
-df = pd.DataFrame(all_data)
-print(df)
-
-# Save it so we don't have to re-pull every time
-df.to_csv("data/financials.csv", index=False)
-print("\nSaved to data/financials.csv")
+if __name__ == "__main__":
+    main()
